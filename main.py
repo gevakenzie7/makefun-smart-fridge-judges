@@ -18,7 +18,9 @@ Adu varian satu mekanisme:
    sekutu/saksi §45/§47.
 
 Pemenang: varian 2, 116/180 karakter dihitung program, budget berfungsi
-(satu napas pesan grup, tidak dipadatkan paksa).
+(satu napas pesan grup, tidak dipadatkan paksa). Cek squint 2 detik:
+pembukaan keempat + jam + cheese kanonis + sting accomplice terbaca
+sekali lihat sebagai pesan kulkas ke grup keluarga, bukan laporan.
 """
 
 ENTRY = (
